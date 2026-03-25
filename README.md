@@ -8,7 +8,6 @@
 
 
 <a href = "mailto:contato@Nathan-PA/"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-<a href = "https://expo.dev/accounts/nathan-pa/snacks" target="_blank"><img src="https://miro.medium.com/max/1400/1*sSxTTLMRuw8-4pUWI0sxGQ.png"  width="74" height="28"/> 
 <a href = "https://www.linkedin.com/in/nathan-pa" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>   
 <a href="mailto:contato@Nathan-PA/" target="_blank" >
 
